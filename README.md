@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mobiloitte Project Management System
 
 A full-stack, responsive Project Management System built with Next.js, Node.js/Express, and MongoDB.
@@ -155,3 +156,6 @@ npm run dev
 ## License
 
 This project is licensed under the MIT License.
+=======
+# Project_Management_System
+>>>>>>> de805199bb0fa72fe32acac9d16e0c36b2263e36
